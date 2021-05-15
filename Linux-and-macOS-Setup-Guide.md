@@ -61,16 +61,16 @@ With everything setup, we can now run NadekoBot. NadekoBot has two modes it can 
 
 ### Run NadekoBot in the background
 
-sdflkjslkfjlskdjflksdjf
+...
 
 ### Run NadekoBot in the background with auto restart
 
-lksjdflksjdfklsjdf
+...
 
 ## Additional Information
 
 ### Displaying NadekoBot's Logs
 
-lskjdflksjdf
-
-### ......
+...
+...
+...
