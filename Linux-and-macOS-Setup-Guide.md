@@ -72,7 +72,6 @@ Now that NadekoBot has been downloaded, we can create its credentials file and s
 Note:
 
 - Only the Bot Token and OwnerID are required. Everything else is optional.
-- The Google API Key is required if you want Nadeko to play music.
 
 Specifics:
 
