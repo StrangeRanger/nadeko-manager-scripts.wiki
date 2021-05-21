@@ -25,7 +25,7 @@ To get started, use the following command to download and run `linuxAIO.sh`:
 
 `curl https://raw.githubusercontent.com/StrangeRanger/NadekoBot-BashScript/master/linuxAIO.sh -o linuxAIO.sh && sudo chmod +x linuxAIO.sh && ./linuxAIO.sh`
 
-You should now see the main menu with the following options:
+If the following command was successfully executed, a menu with the following options (or something very similar) should be displayed:
 
 ```txt
 1. Download NadekoBot
@@ -38,50 +38,68 @@ You should now see the main menu with the following options:
 8. Exit
 ```
 
-If this is your first time running the installer, almost all the options will be disabled (greyed out). They will remain disabled until the proper requirements have been met. # TODO: list where I can see these requirements/add them to file
+If this is your first time running the installer, almost all the options will be disabled (greyed out). They will remain disabled until the requirements have been met.
 
 ## Downloading and Installing the Prerequisites
 
-Before anything else, you'll need to install all the necessary prerequisites. To do this, use option `6`, then follow the instructions prompted on your screen.
+Before downloading NadekoBot, you'll need to first install all the necessary prerequisites.
 
-Once the prerequisites have been successfully installed, option 1 (`Download NadekoBot`) will become enabled.
+Specifics:
+
+- Option to perform action: `6. Install prerequisites`
+- Approximate size of install: 600 MB
+- Option(s) enabled upon successful execution: `1. Download NadekoBot`
 
 ## Downloading NadekoBot
 
-Once the prerequisites have been installed, you can now download NadekoBot. Do this by using option 1, then follow the instructions prompted on your screen.
+With the prerequisites installed, you can now download NadekoBot. After being downloaded, the installer will also build NadekoBot, ensuring that everything is working and is ready to be run when the time comes.
 
-If NadekoBot was successfully downloaded, option 7 (`Set up credentials.json`) will become enabled.
+Specifics:
+
+- Option to perform action: `1. Download NadekoBot`
+- Option(s) enabled upon successful execution: `7. Set up credentials.json`
 
 ## Setting Up 'credentials.json'
 
-Next, you'll need to set up NadekoBot's configuration file, by running option 7. Though before doing this, if you haven't [set up your Discord bot application](https://nadekobot.readthedocs.io/en/latest/create-invite/#creating-discord-bot-application) and [invited the bot to your server](https://nadekobot.readthedocs.io/en/latest/create-invite/#inviting-your-bot-to-your-server), please do it now.
+Now that NadekoBot has been downloaded, we can create it's credentials file and store it at `NadekoBot/src/NadekoBot/credentials.json`. The before doing this, if you haven't already [set up your Discord bot application](https://nadekobot.readthedocs.io/en/latest/create-invite/#creating-discord-bot-application) and [invited the bot to your server](https://nadekobot.readthedocs.io/en/latest/create-invite/#inviting-your-bot-to-your-server), please do it now.
 
 Note:
 
 - Only the Bot Token and OwnerID are required. Everything else is optional.
 - The Google API Key is required if you want Nadeko to play music.
 
+Specifics:
+
+- Option to perform action: `7. Set up credentials.json`
+- Option(s) enabled upon successful execution:
+  - `2. Run NadekoBot in the background`
+  - `3. Run NadekoBot in the background with auto restart`
+
 ## Running NadekoBot
+
+!!! STOPPED EDITING HERE !!!
 
 With everything set up, NadekoBot is ready to go. The installer provides two possible run modes: 1) Run NadekoBot in the background and 2) Run NadekoBot in the background with auto restart.
 
 If you simply want NadekoBot to run in the background of your system until it's shutdown or rebooted, you'll want to use option 2. If you instead want NadekoBot to automatically (re)start upon a system reboot, option 3 would be more ideal.
 
+Upon choosing your preferred run mode, the installer will wait 60 seconds to give Nadeko enough time to start. If you are using a Linux, Nadeko's startup log will be displayed, providing you with the ability to identify any possible errors that may have occurred during the startup process. This functionality is unfortunately not available on macOS, due to the limitations of `launchd`.
+
 ## Additional Information
 
 ### Updating
 
-Option 1, in addition to downloading NadekoBot, can be used to update the bot. If NadekoBot is detected on the system, the installer will create a backup of the current code, download the new code, transfer all necessary files, then rename the backup to 'NadekoBot.old'.
+Option 1, in addition to downloading NadekoBot, can be used to update the bot. If NadekoBot is detected on the system, the installer will create a backup of the current version, download the newest version, transfer all necessary files, then rename the backup to 'NadekoBot.old'.
 
-During this process, if NadekoBot is currently running, the installer will stop the bot. You'll require you to manually start it again, using your preferred run mode, via the installer menu.
+During this process, if NadekoBot is currently running, the installer will stop her. You'll be required to manually start her again using your preferred run mode, via the installer menu.
 
 ### Stopping NadekoBot
 
-If you want to stop NadekoBot, you can do so by using option 4. This will stop the bot if it's currently running and will do nothing if it's not.
+If you need or want to stop NadekoBot, you can do so by using option 4.
 
 ### Displaying NadekoBot's Logs
 
-As of version 2.0.0, the installer no longer uses pm2 as its method of running the bot. Instead, NadekoBot is run using systemd (Linux) and launchd (macOS). Because of this, taking a peek at NadekoBot's logs is quite a bit different. To make this easier, the installer has a built-in option to display these logs live. To do this, you'll want to use option 5 to take a look at them.
+As of version 2.0.0, the installer no longer uses pm2 as its method of running the bot. Instead, NadekoBot is run using systemd (Linux) and launchd (macOS). Because of this, looking at NadekoBot's logs is a bit different. To make this easier, the installer has a built-in option to display these logs as they are created. To use this functionality, you'll want to use option 5.
 
 ### Custom Configurations
 
