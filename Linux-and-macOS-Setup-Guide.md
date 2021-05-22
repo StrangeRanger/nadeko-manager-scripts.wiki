@@ -27,7 +27,7 @@ Below is a list of Linux Distributions and versions of macOS the the installer h
 
 To get started, use the following command to download and run `linuxAIO.sh`:
 
-`curl https://raw.githubusercontent.com/StrangeRanger/NadekoBot-BashScript/master/linuxAIO.sh -o linuxAIO.sh && sudo chmod +x linuxAIO.sh && ./linuxAIO.sh`
+`curl -O https://raw.githubusercontent.com/StrangeRanger/NadekoBot-BashScript/master/linuxAIO.sh && sudo chmod +x linuxAIO.sh && ./linuxAIO.sh`
 
 If the following command was successfully executed, a menu with the following options (or something very similar) should be displayed:
 
