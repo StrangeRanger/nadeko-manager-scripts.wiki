@@ -1,6 +1,6 @@
 # Extra Installer Information
 
-All the information here pertains to things about the installer that didn't belong in the setup guide.
+All the information here pertains to the installer that didn't belong in the setup guide.
 
 ## Customizing Installer Behavior
 

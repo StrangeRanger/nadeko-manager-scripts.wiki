@@ -14,7 +14,7 @@
 
 ### Officially Supported Distributions
 
-Below is a list of Linux Distributions and versions of macOS the the installer have been tested and are officially supported on.
+Below is a list of Linux Distributions and versions of macOS that the installer have been tested and are officially supported on.
 
 | Distro/OS  | Distro/OS Version   |
 | ---------- | ------------------- |
@@ -73,7 +73,7 @@ Specifics:
 
 ## Setting Up 'credentials.json'
 
-Now that NadekoBot has been downloaded, we can create its credentials file and store it at `NadekoBot/src/NadekoBot/credentials.json`. The before doing this, if you haven't already [set up your Discord bot application](https://nadekobot.readthedocs.io/en/latest/create-invite/#creating-discord-bot-application) and [invited the bot to your server](https://nadekobot.readthedocs.io/en/latest/create-invite/#inviting-your-bot-to-your-server), please do it now.
+Now that NadekoBot has been downloaded, we can create its credentials file and store it at `NadekoBot/src/NadekoBot/credentials.json`. Though before doing this, if you haven't already [set up your Discord bot application](https://nadekobot.readthedocs.io/en/latest/create-invite/#creating-discord-bot-application) and [invited the bot to your server](https://nadekobot.readthedocs.io/en/latest/create-invite/#inviting-your-bot-to-your-server), please do it now.
 
 Note:
 
@@ -93,7 +93,7 @@ With everything set up, NadekoBot is ready to go. The installer provides two pos
 
 If you want NadekoBot to automatically start back up if the system is rebooted or the `die` command is used, you'll want to use option 3. If you don't care or want Nadeko to automatically start back up, option 3 would be ideal.
 
-Upon choosing your preferred run mode, the installer will wait 60 seconds to give Nadeko enough time to start. If you are using Linux, Nadeko's startup log will be displayed after those 60 seconds. This makes it easier to identify any possible errors that may have occurred during the startup process. This functionality is unfortunately not available on macOS due to the limitations of `launchd`.
+Upon choosing your preferred run mode, the installer will wait 60 seconds to give Nadeko enough time to start. If you are using Linux, Nadeko's startup logs will be displayed after those 60 seconds. This makes it easier to identify any possible errors that may have occurred during the startup process. This functionality is unfortunately not available on macOS due to the limitations of `launchd`.
 
 Specifics:
 
