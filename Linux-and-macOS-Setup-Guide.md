@@ -8,7 +8,9 @@
 | [Downloading NadekoBot](#downloading-nadekobot)                                               |
 | [Setting Up 'credentials.json'](#setting-up-credentialsjson)                                  |
 | [Running NadekoBot](#running-nadekobot)                                                       |
-| [Additional Information](#additional-information)                                             |
+| [Updating](#updating)                                                                         |
+| [Stopping NadekoBot](#stopping-nadekoBot)                                                     |
+| [Displaying NadekoBot's Logs](#displaying-nadekobots-logs)
 
 ### Officially Supported Distributions
 
@@ -41,6 +43,10 @@ If the following command was successfully executed, a menu with the following op
 ```
 
 If this is your first time running the installer, almost all the options will be disabled (greyed out). They will remain disabled until the requirements have been met.
+
+Note:
+
+By default, the installer doesn't allow its execution with root privilege. For information on how to configure the installer's behavior, refer to [this section of the wiki](https://github.com/StrangeRanger/NadekoBot-BashScript/wiki/Linux-and-macOS-Installer-Info).
 
 ## Downloading and Installing the Prerequisites
 
