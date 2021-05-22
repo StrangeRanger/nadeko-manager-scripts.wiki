@@ -1,6 +1,6 @@
 # Extra Installer Information
 
-All the information here pertains to the Linux and macOS installer that didn't belong in teh setup guide.
+All the information here pertains to things about the installer that didn't belong in the setup guide.
 
 ## Customizing Installer Behavior
 
