@@ -46,7 +46,7 @@ If this is your first time running the installer, almost all the options will be
 
 Note:
 
-By default, the installer doesn't allow its execution with root privilege. For information on how to configure the installer's behavior, refer to [this section of the wiki](https://github.com/StrangeRanger/NadekoBot-BashScript/wiki/Linux-and-macOS-Installer-Info).
+By default, the installer doesn't allow its execution with root privilege. For information on how to configure the installer's behavior, refer to [this section of the wiki](https://github.com/StrangeRanger/NadekoBot-BashScript/wiki/Installer-Info).
 
 ## Downloading and Installing the Prerequisites
 
