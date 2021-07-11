@@ -44,9 +44,7 @@ If the following command was successfully executed, a menu with the following op
 
 If this is your first time running the installer, almost all the options will be disabled (greyed out). They will remain disabled until the requirements have been met.
 
-Note:
-
-By default, the installer doesn't allow its execution with root privilege. For information on how to configure the installer's behavior, refer to [this section of the wiki](https://github.com/StrangeRanger/NadekoBot-BashScript/wiki/Installer-Info).
+**Note:** By default, the installer doesn't allow its execution with root privilege. For information on how to configure the installer's behavior, refer to [this section of the wiki](https://github.com/StrangeRanger/NadekoBot-BashScript/wiki/Installer-Info).
 
 ## Downloading and Installing the Prerequisites
 
@@ -91,9 +89,9 @@ Specifics:
 
 With everything set up, NadekoBot is ready to go. The installer provides two possible run modes: Run NadekoBot in the background and Run NadekoBot in the background with auto restart.
 
-If you want NadekoBot to automatically start back up if the system is rebooted or the `die` command is used, you'll want to use option 3. If you don't care or want Nadeko to automatically start back up, option 3 would be ideal.
+If you want NadekoBot to automatically start back up if the system is rebooted or the `die` command is used, you'll want to use option 3. If you don't care or want Nadeko to automatically start back up, option 2 would be ideal.
 
-Upon choosing your preferred run mode, the installer will wait 60 seconds to give Nadeko enough time to start. If you are using Linux, Nadeko's startup logs will be displayed after those 60 seconds. This makes it easier to identify any possible errors that may have occurred during the startup process. This functionality is unfortunately not available on macOS due to the limitations of `launchd`.
+Upon choosing your preferred run mode, the installer will display the startup logs of NadekoBot, as they are created. This makes it easier to identify any possible errors that may have occurred during the startup process. At any time, you can exit/stop displaying the logs by pressing `CTRL + C` on your keyboard.
 
 Specifics:
 
@@ -106,7 +104,7 @@ Specifics:
 
 ## Updating
 
-Option 1, in addition to downloading NadekoBot, can be used to update the bot. If NadekoBot has already been downloaded, the installer will create a backup of the current version, download the newest version, transfer all necessary files, then rename the backup to `NadekoBot.old`.
+Option 1, in addition to downloading NadekoBot, can be used to update the bot. If NadekoBot has already been downloaded, the current code will be moved to a directory called `NadekoBot.old` and the new code will be downloaded.
 
 During this process, if NadekoBot is currently running, the installer will stop her. You'll be required to manually start her up again using one of the run modes. This allows for any changes to NadekoBot to take effect.
 
@@ -132,7 +130,7 @@ Specifics:
 
 ## Displaying NadekoBot's Logs
 
-As of version 2.0.0, the installer no longer uses pm2 as its method of running the bot. Instead, NadekoBot is run using systemd (Linux) and launchd (macOS). Because of this, displaying NadekoBot's logs is a bit different. To make this easier, the installer has a built-in option to display these logs as they are created.
+As of version 2.0.0, the installer no longer uses pm2 as its method of running the bot. Instead, NadekoBot is run using systemd (Linux) and launchd (macOS). Because of this, displaying NadekoBot's logs is a bit different. To make this easier, the installer has a built-in option to display these logs as they are created. This is similar to how the logs are displayed upon running NadekoBot in a specified mode, with the exception that the end-user is having the logs displayed at any point in time.
 
 Specifics:
 
